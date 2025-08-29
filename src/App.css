@@ -1,0 +1,35 @@
+.container {
+  margin: 0 auto;
+  max-width: 1440px;
+}
+
+.btn-list {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.btn {
+  width: 250px;
+  height: 30px;
+  margin: 20px;
+  border: 0.1 solid;
+  border-color: black;
+  border-radius: 10px;
+  background: #ccc;
+}
+
+
+
+.project-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px; 
+}
+
+.project {
+  width: 400px;
+  height: auto;
+  padding: 10px;
+  margin-bottom: 10px;
+}
